@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="spinner.css" />
+  <title>Flixx | Movie Details</title>
+</head>
+
+<body>
+
+  <header>
+    <nav class="navBar">
+      <div class="nav-content">
+        <div class="logo">
+          <h1><a href="index.html">FLIXX</a></h1>
+        </div>
+        <ul class="item-list ">
+          <li class="items"><a class="nav-links" href="/index.html">Movies</a></li>
+          <li class="items"><a class="nav-links" href="/shows.html">TV Shows</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <div class="spinner-container">
+    <div class="loader"></div>
+  </div>
+
+  <main>
+    <section id="movieDetails">
+      <div class="container-main">
+        <div class="btn-back">
+          <button class="btn-primary btn-primary-link"> <a href="/index.html">Back To Movies</a></button>
+        </div>
+        <div class="movie-details">
+          <div class="movieInfo-main">
+            <div class="movie-img">
+              <img src="./img/no-image.jpg" alt="image">
+            </div>
+            <div class="movie-description">
+              <div class="movie-title">
+                <h2>MOVIE TITLE</h2>
+              </div>
+              <div class="details">
+                <h4><i class="fas fa-star text-secondary"></i> 8/10 </h4>
+                <p id="releaseDate">Release Date: XX/XX/XXXX</p>
+                <p id="movieDescription">Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores atque
+                  molestiae error debitis provident dolore hic odit, impedit sint, voluptatum consectetur assumenda
+                  expedita perferendis obcaecati veritatis voluptatibus. Voluptatum repellat suscipit, quae molestiae
+                  cupiditate modi libero dolorem commodi obcaecati! Ratione quia corporis recusandae delectus
+                  perspiciatis consequatur ipsam. Cumque omnis ad recusandae.</p>
+                <div class="movie-genre">
+                  <h5>Genres</h5>
+                  <p></p>
+                  <p></p>
+                  <p></p>
+                </div>
+              </div>
+              <div class="btn-homePage">
+                <button class="btn-primary btn-primary-link"><a href="/index.html">Visit Movie Homepage</a></button>
+              </div>
+            </div>
+          </div>
+          <div class="movie-info">
+            <div class="movie-title">
+              <h2>MOVIE INFO</h2>
+            </div>
+            <div class="movie-costs">
+              <p><span>Budget:</span></p>
+              <p><span>Revenue:</span></p>
+              <p><span>Runtime:</span></p>
+              <p><span>Status:</span></p>
+            </div>
+            <div class="production-company">
+              <h4>Production Companies</h4>
+              <p></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer-index">
+    <div class="logo-footer">
+      <h2>FLIXX</h2>
+    </div>
+    <div class="social-media">
+      <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook"></i></a>
+      <a href="https://instagram.com/"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="https://x.com/"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>

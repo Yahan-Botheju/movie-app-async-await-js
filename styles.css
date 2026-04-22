@@ -1,0 +1,681 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	overflow-x: hidden;
+	font-family: "Barlow Semi Condensed", sans-serif;
+	font-weight: 300;
+  font-style: normal;
+}
+
+ 
+.navBar {
+	background: black;
+	color: #fff;
+
+	display: flex;
+	justify-content: center;
+	height: 70px;
+	z-index: 999;
+}
+
+.nav-content {
+	display: flex;
+	align-items: center;
+
+	width: 100%;
+	max-width: 1100px;
+	justify-content: space-between;
+	padding: 0 25px;
+}
+
+.item-list {
+	display: flex;
+	align-items: center;
+}
+
+.item-list li {
+	list-style: none;
+	margin: 5px 10px;
+}
+
+.item-list a {
+	font-size: 18px;
+	color: #fff;
+	text-decoration: none;
+	transition: 0.3s ease;
+}
+
+.logo h1 a {
+	font-weight: 800;
+	text-decoration: none;
+	color: #fff;
+}
+
+.high-light {
+	color: gold !important;
+	font-weight: 600;
+}
+
+/* section one */
+
+main {
+	color: #fff;
+}
+
+#hero-section {
+	height: 100vh;
+	background: url('./img/showcase-bg.jpg') no-repeat center center/cover;
+
+
+}
+
+.main-container {
+	padding: 10px;
+	height: 80vh;
+
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+.title {
+	margin-top: 40px;
+	margin-bottom: 25px;
+}
+
+.image-container-main {
+	margin-bottom: 0;
+	padding: 10px;
+	background: #020d18;
+
+	box-shadow: 0 4px 20px #1f045066;
+	border-radius: 5px;
+	width: 85%;
+
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+}
+
+.swiper-slide {
+	border-radius: 5px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	width: 100%;
+	width: 400px;
+	padding-top: 10px;
+	padding-left: 10px;
+	padding-right: 10px;
+}
+
+.image img {
+	width: 100%;
+	max-width: 400px;
+	height: auto;
+	border-radius: 8px;
+	object-fit: cover;
+}
+
+.icon-container {
+	text-align: center;
+	margin: 10px 0;
+}
+
+.icon-container i {
+	color: gold;
+}
+
+/* section - 2 */
+
+#content-section {
+	background: #020d18;
+}
+
+.sub-container {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+.search {
+	width: 100%;
+	max-width: 650px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: flex-start;
+
+	margin: 50px 0;
+	padding: 5px 20px;
+}
+
+.radio-buttons input {
+	margin: 4px;
+}
+
+.radio-buttons label {
+	margin-right: 15px;
+}
+
+.search-items {
+	margin: 5px 0;
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.search-items input {
+	width: 100%;
+	max-width: 500px;
+	padding: 15px 10px;
+	margin: 5px;
+	border: none;
+	border: 1px solid #fff;
+	border-radius: 5px;
+	background: none;
+	color: #fff;
+}
+
+.search-items button {
+	padding: 15px 35px;
+	border-radius: 5px;
+	margin: 5px;
+	border: 1px solid gold;
+
+	background: gold;
+}
+
+button:hover {
+	background: rgb(2, 13, 24);
+	color: #fff;
+	border: 1px solid gold;
+	transition: 0.3s ease-in;
+}
+
+.movieCard-container {
+	margin-bottom: 50px;
+	width: 100%;
+	max-width: 1200px;
+}
+
+.title {
+	text-align: center;
+}
+
+.movie-card-container {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+	gap: 20px;
+	padding: 0 20px;
+	box-sizing: border-box;
+}
+
+.shows-card-container {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+	gap: 20px;
+	padding: 0 20px;
+	box-sizing: border-box;
+}
+
+.search-card-container {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+	gap: 20px;
+	padding: 0 20px;
+	box-sizing: border-box;
+
+	margin-bottom: 15px;
+}
+
+.card {
+	background: #04376b;
+	width: 100%;
+	min-height: 450px;
+	margin: 0;
+	padding: 5px;
+	border-radius: 6px;
+	overflow: hidden;
+	transition: transform 0.3s ease;
+}
+
+.card:hover {
+	transform: scale(1.05);
+}
+
+.card img {
+	width: 100%;
+	border-radius: 5px;
+}
+
+.card .card-text {
+	line-height: 1.5;
+	margin: 10px;
+	font-size: 18px;
+}
+
+/* footer */
+
+#footer-index {
+	height: 130px;
+
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	background: rgb(0, 0, 0);
+}
+
+.logo-footer h2 {
+	color: aliceblue;
+	font-size: 26px;
+	font-family: "Barlow Semi Condensed", sans-serif;
+	font-weight: 800;
+	margin: 10px 0;
+}
+
+.social-media i {
+	font-size: 20px;
+	margin: 15px 7px;
+	color: rgb(255, 255, 255);
+}
+
+/* Movie Details Page */
+
+.btn-primary {
+	font-family: "Barlow Semi Condensed", sans-serif;
+	font-size: 15px;
+	font-weight: 400;
+	text-decoration: none;
+	
+
+	padding: 10px 16px;
+	border-radius: 5px;
+	color: #fff;
+	border: 1px solid gold;
+	background: none;
+}
+
+.btn-primary:hover {
+	background: gold;
+	color: black;
+}
+
+
+
+
+
+.btn-primary-link a{
+	font-family: "Barlow Semi Condensed", sans-serif;
+	font-size: 15px;
+	font-weight: 400;
+	text-decoration: none;
+	
+
+	 
+	border-radius: 5px;
+	color: #fff;
+	 
+	background: none;
+}
+
+.btn-primary-link:hover a{
+	font-weight: 400;
+	color: black;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#movieDetails {
+	background: rgb(2, 13, 24);
+	background: url('./img/showcase-bg.jpg') no-repeat center center/cover;
+}
+
+#tvShowsDetails {
+	background: rgb(2, 13, 24);
+	background: url('./img/showcase-bg.jpg') no-repeat center center/cover;
+}
+
+.container-main {
+	width: 100%;
+	max-width: 1100px;
+
+	margin: 0 auto;
+	padding: 0 25px;
+}
+
+.tvShows-container-main {
+	width: 100%;
+	max-width: 1100px;
+
+	margin: 0 auto;
+	padding: 0 25px;
+}
+
+.movie-img {
+	margin-right: 60px;
+}
+
+.tvShows-img {
+	margin-right: 60px;
+}
+
+.movie-img img {
+	/* width: 100%; */
+	max-width: 400px;
+	height: auto;
+	border-radius: 10px;
+}
+
+.tvShows-img img {
+	/* width: 100%; */
+	max-width: 400px;
+	height: auto;
+	border-radius: 10px;
+}
+
+.movie-details {
+	display: flex;
+	flex-direction: column;
+}
+
+.tvShows-details {
+	display: flex;
+	flex-direction: column;
+}
+
+.btn-back .btn-primary {
+	margin: 30px 0;
+}
+
+.movieInfo-main {
+	display: flex;
+	flex-direction: row;
+	margin-top: 20px;
+}
+
+.tvShowsInfo-main {
+	display: flex;
+	flex-direction: row;
+	margin-top: 20px;
+}
+
+.movie-description {
+	width: 100%;
+	max-width: 700px;
+
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: flex-start;
+}
+
+.tvShows-description {
+	width: 100%;
+	max-width: 700px;
+
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: flex-start;
+}
+
+.movie-title {
+	text-align: center;
+	margin: 20px 0;
+	align-self: center;
+	font-weight: 600;
+}
+
+.tvShows-title {
+	text-align: center;
+	margin: 20px 0;
+	align-self: center;
+	font-weight: 600;
+}
+
+.details h4 {
+	margin-bottom: 25px;
+}
+
+.tvShowDetails h4 {
+	margin-bottom: 25px;
+}
+
+.details i {
+	color: gold;
+}
+
+.tvShowDetails i {
+	color: gold;
+}
+
+.details #releaseDate {
+	margin-bottom: 25px;
+}
+
+.tvShowDetails #tvShows-releaseDate {
+	margin-bottom: 25px;
+}
+
+.details #movieDescription {
+	margin-bottom: 25px;
+}
+
+.tvShowDetails #tvShowDescription {
+	margin-bottom: 25px;
+}
+
+.details .movie-genre {
+	margin-bottom: 25px;
+}
+
+.tvShowDetails .tvShows-genre {
+	margin-bottom: 25px;
+}
+
+/* Movie Info & tv shows*/
+
+.movie-costs span {
+	color: gold;
+}
+
+.tvShows-costs span {
+	color: gold;
+}
+
+.movie-costs p {
+	padding: 15px 5px;
+	border-bottom: 1px solid rgba(128, 128, 128, 0.274);
+}
+
+.tvShows-costs p {
+	padding: 15px 5px;
+	border-bottom: 1px solid rgba(128, 128, 128, 0.274);
+}
+
+.production-company {
+	margin: 25px 5px;
+}
+
+.tvShows-production-company {
+	margin: 25px 5px;
+}
+
+/* Search Page */
+
+.btn-primary-page {
+	font-family: "Barlow Semi Condensed", sans-serif;
+	font-size: 15px;
+	font-weight: 400;
+	
+
+	padding: 10px 16px;
+	border-radius: 5px;
+	color: #fff;
+	border: 1px solid gold;
+	background: none;
+	margin-right: 5px;
+	margin-bottom: 10px;
+}
+
+.btn-primary-page:hover {
+	background: gold;
+	color: black;
+}
+
+
+
+.button-link a{
+	font-size: 18px;
+	color: #fff;
+	text-decoration: none;
+	transition: 0.3s ease;
+}
+.button-link:hover a{
+	background: gold;
+	color: black;
+}
+
+.search-page {
+	margin-bottom: 80px;
+}
+
+.pagination {
+	/* border: 1px solid white; */
+
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: flex-start;
+
+	padding: 5px 20px;
+	margin-bottom: 0;
+}
+
+/* Error Message */
+
+.message-container {
+	display: none;
+
+	height: 100vh;
+
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+	background: rgba(240, 176, 219, 0.747);
+	display: none;
+}
+
+.error-message {
+	border: 3px solid red;
+
+	max-width: 600px;
+	width: 300px;
+	text-align: center;
+	padding: 15px;
+	border-radius: 5px;
+	font-size: 18px;
+	font-weight: 600;
+	background: rgba(247, 59, 137, 0.507);
+	color: rgb(255, 0, 13);
+}
+
+/* Hide and show Element */
+
+.hide-el {
+	display: none !important;
+}
+
+.display-el {
+	display: flex !important;
+}
+
+.hide-loader {
+	display: none !important;
+}
+
+.display-loader {
+	display: inline-flex !important;
+}
+
+@media (max-width: 768px) {
+
+  /* Shared layout for Movie & TV pages */
+  .movieInfo-main,
+  .tvShowsInfo-main {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .movie-img,
+  .tvShows-img {
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+
+  .movie-img img,
+  .tvShows-img img {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .movie-description,
+  .tvShows-description {
+    align-items: center;
+    text-align: center;
+  }
+
+  .details h4,
+  .details p,
+  .tvShowDetails h4,
+  .tvShowDetails p {
+    text-align: center;
+  }
+
+  .movie-genre,
+  .tvShows-genre {
+    text-align: center;
+  }
+
+  .btn-back,
+  .btn-homePage {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .btn-primary {
+    width: 100%;
+    max-width: 250px;
+  }
+
+  .movie-info,
+  .tvShow-info {
+    margin-top: 40px;
+  }
+}
