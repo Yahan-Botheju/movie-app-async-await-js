@@ -4,8 +4,7 @@
 
 ### 🎬 Movie & TV Show Web App
 
-🔗 **Live Demo:** https://movie-api-async-await-js.netlify.app/
-📂 **Source Code:** https://github.com/Yahan-Botheju/your-repo
+🔗 **Live Demo:** https://movie-app-async-await.netlify.app/
 
 ---
 
@@ -342,7 +341,7 @@ This project demonstrates:
 
 ## 🙏 Acknowledgement
 
-I completed the **Brad Traversy JavaScript 2.0 course** and would like to thank him for the guidance and structured learning path.
+I completed the **@Brad-Traversy JavaScript 2.0 course** and would like to thank him for the guidance and structured learning path.
 
 - The **overall project idea / structure** was inspired by the course.
 - However, **all code in this project is written by me** based on my own understanding.
